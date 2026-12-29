@@ -1,0 +1,16 @@
+Q:\Study\projects\shaders-app\bin\Debug\net11.0\shaders-app.exe
+Q:\Study\projects\shaders-app\bin\Debug\net11.0\shaders-app.deps.json
+Q:\Study\projects\shaders-app\bin\Debug\net11.0\shaders-app.runtimeconfig.json
+Q:\Study\projects\shaders-app\bin\Debug\net11.0\shaders-app.runtimeconfig.dev.json
+Q:\Study\projects\shaders-app\bin\Debug\net11.0\shaders-app.dll
+Q:\Study\projects\shaders-app\bin\Debug\net11.0\shaders-app.pdb
+Q:\Study\projects\shaders-app\obj\Debug\net11.0\shaders-app.GeneratedMSBuildEditorConfig.editorconfig
+Q:\Study\projects\shaders-app\obj\Debug\net11.0\shaders-app.AssemblyInfoInputs.cache
+Q:\Study\projects\shaders-app\obj\Debug\net11.0\shaders-app.AssemblyInfo.cs
+Q:\Study\projects\shaders-app\obj\Debug\net11.0\shaders-app.csproj.CoreCompileInputs.cache
+Q:\Study\projects\shaders-app\obj\Debug\net11.0\shaders-app.dll
+Q:\Study\projects\shaders-app\obj\Debug\net11.0\refint\shaders-app.dll
+Q:\Study\projects\shaders-app\obj\Debug\net11.0\shaders-app.pdb
+Q:\Study\projects\shaders-app\obj\Debug\net11.0\shaders-app.genruntimeconfig.cache
+Q:\Study\projects\shaders-app\obj\Debug\net11.0\ref\shaders-app.dll
+Q:\Study\projects\shaders-app\obj\Debug\net11.0\shaders-.79BD718A.Up2Date

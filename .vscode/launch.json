@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+    
+        {
+            "name": "C#: shaders-app [shaders-app]",
+            "type": "dotnet",
+            "request": "launch",
+            "projectPath": "Q:\\Study\\projects\\shaders-app\\shaders-app.csproj",
+            "launchProfileName": "shaders-app",
+            "launchConfigurationId": "shaders-app",
+            "console": "externalTerminal"
+        }
+    ]
+}

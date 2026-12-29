@@ -33,7 +33,8 @@ namespace ShadersApp
                 Raylib.BeginDrawing();
                 Raylib.ClearBackground(Color.Black);
 
-                Raylib.DrawText($"Time: {time:F2}", 5, 5, 18, Color.White);
+                Raylib.DrawFPS(10, 10);
+                Raylib.DrawText($"Time: {time:F2}", 10, 30, 18, Color.White);
 
                 Raylib.EndDrawing();
             }
